@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  /* Light mode colors */
+  --color-primary: #3b82f6;
+  --color-accent: #8b5cf6;
+  --color-background: #ffffff;
+  --color-foreground: #1f2937;
+  --color-muted-foreground: #6b7280;
+  --color-primary-foreground: #ffffff;
+
+  /* Dark mode colors */
+  --color-primary-dark: #60a5fa;
+  --color-accent-dark: #a78bfa;
+  --color-background-dark: #111827;
+  --color-foreground-dark: #f9fafb;
+  --color-muted-foreground-dark: #9ca3af;
+}
+
+/* Base styles */
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.dark body {
+  background-color: var(--color-background-dark);
+  color: var(--color-foreground-dark);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Dark mode utility classes */
+.dark .text-foreground {
+  color: var(--color-foreground-dark);
+}
+
+.dark .text-primary {
+  color: var(--color-primary-dark);
+}
+
+.dark .text-muted-foreground {
+  color: var(--color-muted-foreground-dark);
+}
+
+.dark .bg-primary {
+  background-color: var(--color-primary-dark);
+}
+
+.dark .bg-accent {
+  background-color: var(--color-accent-dark);
+}
+
+.dark .bg-background {
+  background-color: var(--color-background-dark);
+}
+
+.dark .text-primary-foreground {
+  color: var(--color-foreground-dark);
+}
+
+.dark .hover\:bg-primary\/90:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.dark .hover\:shadow-primary\/50:hover {
+  --tw-shadow-color: var(--color-primary-dark);
+}
+
+.dark .hover\:shadow-lg:hover {
+  --tw-shadow-color: var(--color-primary-dark);
+}
+
+/* Dark mode gradient overrides */
+.dark .from-primary\/30 {
+  --tw-gradient-from: var(--color-primary-dark);
+}
+
+.dark .to-accent\/30 {
+  --tw-gradient-to: var(--color-accent-dark);
+}
+
+/* Dark mode border colors */
+.dark .border-primary-dark\/10 {
+  border-color: rgba(96, 165, 250, 0.1);
+}

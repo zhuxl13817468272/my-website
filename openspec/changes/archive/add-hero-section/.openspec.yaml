@@ -1,0 +1,10 @@
+version: 1
+name: add-hero-section
+created: 2026-04-14
+artifacts:
+  - id: proposal
+    status: done
+  - id: design
+    status: done
+  - id: tasks
+    status: done
